@@ -29,6 +29,7 @@ return {
       "yaml",
       "bash",
       "regex",
+      "cpp"
       -- ... your parsers
     }
     local alreadyInstalled = require('nvim-treesitter.config').get_installed()

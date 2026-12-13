@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.9.1",
   "theme": "gruvbox-material",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.2-sol",
@@ -43,5 +43,12 @@
   "treeFilterMode": "all",
   "doubleEscapeAction": "tree",
   "defaultProjectTrust": "ask",
-  "powerline": "compact"
+  "powerline": "compact",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.44.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.4.4",
+    "{\"source\":\"npm:@tmustier/pi-usage-extension\",\"scope\":\"user\"}": "0.9.5",
+    "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0"
+  },
+  "radiusIntroShown": true
 }

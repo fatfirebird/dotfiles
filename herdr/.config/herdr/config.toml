@@ -1,0 +1,125 @@
+onboarding = false
+
+[theme]
+name = "gruvbox"
+auto_switch = false
+
+[theme.custom]
+# Match tmux's dark bar; Herdr uses surface0 behind inactive tabs.
+panel_bg = "#1d2021"
+surface0 = "#1d2021"
+sidebar_bg = "#1d2021"
+text = "#a69a81"
+overlay0 = "#504945"
+# Herdr shares the active tab fill with pane focus and other highlights.
+accent = "#a69a81"
+
+[terminal]
+new_cwd = "follow"
+
+[ui]
+mouse_capture = true
+copy_on_select = true
+prompt_new_tab_name = false
+prompt_new_workspace_name = true
+pane_gaps = false
+pane_outer_borders = false
+pane_scrollbars = false
+tab_bar_position = "top"
+tab_bar_right = []
+
+[keys]
+prefix = "ctrl+space"
+settings = "prefix+alt+s"
+detach = ["prefix+d", "prefix+q"]
+reload_config = "prefix+r"
+resize_mode = "prefix+shift+r"
+
+# Herdr workspaces are the equivalent of tmux sessions here; tabs are windows.
+workspace_picker = ["prefix+w", "prefix+shift+s"]
+goto = ["prefix+g", "prefix+shift+w"]
+rename_workspace = "prefix+alt+w"
+new_workspace = "prefix+shift+n"
+next_workspace = "prefix+tab"
+previous_workspace = "prefix+shift+tab"
+cycle_pane_next = ""
+cycle_pane_previous = ""
+
+focus_agent = "prefix+alt+1..9"
+
+new_tab = "prefix+c"
+previous_tab = ["prefix+p", "prefix+ctrl+p"]
+next_tab = ["prefix+n", "prefix+ctrl+n"]
+move_tab_previous = "prefix+<"
+move_tab_next = "prefix+>"
+close_tab = "prefix+shift+x"
+
+focus_pane_left = "prefix+h"
+focus_pane_down = "prefix+j"
+focus_pane_up = "prefix+k"
+focus_pane_right = "prefix+l"
+split_vertical = "prefix+s"   # Side by side, like tmux split-window -h.
+split_horizontal = "prefix+v" # Stacked, like tmux split-window -v.
+close_pane = "prefix+x"
+rename_pane = "prefix+alt+p"
+copy_mode = "prefix+["
+
+[[keys.command]]
+key = "prefix+shift+p"
+type = "popup"
+command = 'exec "${SHELL:-sh}"'
+width = "80%"
+height = "80%"
+description = "Open a shell popup in the current directory"
+
+[[keys.command]]
+key = "prefix+shift+y"
+type = "shell"
+command = 'if [ -n "$HERDR_ACTIVE_PANE_CWD" ]; then printf "%s" "$HERDR_ACTIVE_PANE_CWD" | wl-copy; fi'
+description = "Copy the current pane directory (Wayland)"
+
+# Sesh uses Herdr as its backend; plain fzf runs inside Herdr's popup.
+[[keys.command]]
+key = "prefix+t"
+type = "popup"
+command = 'exec bash "${XDG_CONFIG_HOME:-$HOME/.config}/herdr/sesh-picker.sh"'
+width = "80%"
+height = "70%"
+description = "Open the Sesh workspace picker"
+
+# See docs/herdr.md for plugin installation.
+[[keys.command]]
+key = "prefix+shift+f"
+type = "plugin_action"
+command = "herdr.palette.toggle"
+description = "Open the command palette"
+
+[[keys.command]]
+key = "prefix+u"
+type = "plugin_action"
+command = "herdr-fzf-url.pick"
+description = "Pick a URL from the current pane"
+
+[[keys.command]]
+key = "ctrl+h"
+type = "plugin_action"
+command = "local.vim-navigator.left"
+description = "Move left across Vim splits or Herdr panes"
+
+[[keys.command]]
+key = "ctrl+j"
+type = "plugin_action"
+command = "local.vim-navigator.down"
+description = "Move down across Vim splits or Herdr panes"
+
+[[keys.command]]
+key = "ctrl+k"
+type = "plugin_action"
+command = "local.vim-navigator.up"
+description = "Move up across Vim splits or Herdr panes"
+
+[[keys.command]]
+key = "ctrl+l"
+type = "plugin_action"
+command = "local.vim-navigator.right"
+description = "Move right across Vim splits or Herdr panes"
