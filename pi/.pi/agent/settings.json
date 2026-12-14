@@ -29,7 +29,8 @@
         "-dist/extensions/agent-browser/index.js"
       ]
     },
-    "npm:pi-context"
+    "npm:pi-context",
+    "npm:pi-subagents-lite"
   ],
   "enableInstallTelemetry": false,
   "quietStartup": false,
