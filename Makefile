@@ -1,4 +1,4 @@
-PACKAGES ?= agents herdr kitty nvim opencode pi sway tmux workmux yazi
+PACKAGES ?= agents herdr kitty nvim opencode pi sway tmux yazi
 STOW_TARGET ?= $(HOME)
 STOW_FLAGS ?=
 
