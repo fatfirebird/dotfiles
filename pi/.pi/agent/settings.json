@@ -34,6 +34,9 @@
   ],
   "enableInstallTelemetry": false,
   "quietStartup": false,
+  "terminal": {
+    "hyperlinks": false
+  },
   "extensions": [
     "+extensions/footer.ts",
     "+builtin:mcp"
