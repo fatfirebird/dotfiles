@@ -1,5 +1,4 @@
 local fzf = require("fzf-lua")
-local zk = require("zk.commands")
 
 -- FZF
 vim.keymap.set("n", "<leader>p", fzf.files, { desc = "FZF find files" })
@@ -122,19 +121,15 @@ vim.keymap.set("c", "<c-s>", function()
   require("flash").toggle()
 end, { desc = "Toggle Flash Search" })
 
--- Open opencode in tmux
-vim.keymap.set('n', '<leader>ac', function()
-  vim.fn.jobstart({
-    'tmux', 'split-window', '-h', '-p', '30',
-    '-c', vim.fn.expand('%:p:h'),
-    'opencode'
-  })
-end)
-
-
 -- Zk
 vim.keymap.set("n", "<leader>fzn", "<Cmd>ZkNotes { sort = { 'modified' } }<CR>", { desc = "Zk find notes" })
 vim.keymap.set("n", "<leader>fzt", "<Cmd>ZkTags<CR>", { desc = "Zk find tags" })
 vim.keymap.set("n", "<leader>fzl", "<Cmd>ZkLinks<CR>", { desc = "Zk find links" })
 vim.keymap.set("n", "<leader>znt", "<Cmd>ZkNew<CR>", { desc = "Zk new note" })
 vim.keymap.set("n", "<leader>zl", "<Cmd>ZkInsertLink<CR>", { desc = "Zk insert link" })
+
+-- multicursor
+vim.keymap.set("n", "<c-q>", function()
+  local mc_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+  vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1)
+end)
