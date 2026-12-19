@@ -28,13 +28,13 @@
   "nui.nvim": { "branch": "main", "commit": "10fc361835c856ba4233ef5ea135b919bf3dce97" },
   "nvim-cmp": { "branch": "main", "commit": "fe29aba4117227a6df637bc41e4b4fb4e98864a0" },
   "nvim-herdr-navigation": { "branch": "master", "commit": "7798a2f027465698cb1a51695327e138319f61f3" },
-  "nvim-lsp-file-operations": { "branch": "master", "commit": "ee6f40092c08d1e8234225a192938fb153818aa8" },
-  "nvim-lspconfig": { "branch": "master", "commit": "f196f193519c804a86a0bf84d31663c3e80f6625" },
-  "nvim-treesitter": { "branch": "main", "commit": "194492ac65136f5ad94e1815624cc8c2c59851c1" },
+  "nvim-lsp-file-operations": { "branch": "master", "commit": "ccda0122157b7c7e7ee71e607d83919842a5f58e" },
+  "nvim-lspconfig": { "branch": "master", "commit": "6658acf2ccc5234cc779207df69e0c82abb6b5f4" },
+  "nvim-treesitter": { "branch": "main", "commit": "dcd974bfc868509cefdee8260fb2b53f3bbed9ab" },
   "nvim-web-devicons": { "branch": "master", "commit": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b" },
   "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
-  "remark.nvim": { "branch": "main", "commit": "dec3ff3913f28c8821da651858241403ec0a34b9" },
+  "remark.nvim": { "branch": "main", "commit": "a483790b6374cd4129f848649d03aff5d6255a6b" },
   "render-markdown.nvim": { "branch": "main", "commit": "d0eec75532054052517b493f70d9e804fb40a35c" },
-  "vim-tmux-navigator": { "branch": "master", "commit": "e41c431a0c7b7388ae7ba341f01a0d217eb3a432" },
-  "zk": { "branch": "main", "commit": "054a121d262a11f2e76a3966e14815141f0b6174" }
+  "vim-tmux-navigator": { "branch": "master", "commit": "fb217852efb294a50a10507fc8d53709696b6e23" },
+  "zk": { "branch": "main", "commit": "79c43e0289bef3a2e4bc599ad45e0f4b83d3b449" }
 }
