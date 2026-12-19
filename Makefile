@@ -1,4 +1,4 @@
-PACKAGES ?= agents herdr kitty nvim pi sway tmux yazi
+PACKAGES ?= agents bat herdr kitty lazygit nvim pi sway tmux yazi
 STOW_TARGET ?= $(HOME)
 STOW_FLAGS ?=
 

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>name</key>
+    <string>Gruvbox Material Dark Hard</string>
+    <key>settings</key>
+    <array>
+        <dict>
+            <key>settings</key>
+            <dict>
+                <key>background</key><string>#1d2021</string>
+                <key>foreground</key><string>#d4be98</string>
+            </dict>
+        </dict>
+        <dict>
+            <key>scope</key><string>comment</string>
+            <key>settings</key><dict><key>foreground</key><string>#928374</string></dict>
+        </dict>
+        <dict>
+            <key>scope</key><string>keyword, storage</string>
+            <key>settings</key><dict><key>foreground</key><string>#ea6962</string></dict>
+        </dict>
+        <dict>
+            <key>scope</key><string>keyword.operator</string>
+            <key>settings</key><dict><key>foreground</key><string>#e78a4e</string></dict>
+        </dict>
+        <dict>
+            <key>scope</key><string>string, entity.name.function, support.function</string>
+            <key>settings</key><dict><key>foreground</key><string>#a9b665</string></dict>
+        </dict>
+        <dict>
+            <key>scope</key><string>constant.numeric, constant.language.boolean</string>
+            <key>settings</key><dict><key>foreground</key><string>#d3869b</string></dict>
+        </dict>
+        <dict>
+            <key>scope</key><string>constant, support.constant</string>
+            <key>settings</key><dict><key>foreground</key><string>#89b482</string></dict>
+        </dict>
+        <dict>
+            <key>scope</key><string>entity.name.type, support.type, support.class, storage.type, constant.character.escape, markup.heading</string>
+            <key>settings</key><dict><key>foreground</key><string>#d8a657</string></dict>
+        </dict>
+        <dict>
+            <key>scope</key><string>variable, entity.name.tag, markup.underline.link</string>
+            <key>settings</key><dict><key>foreground</key><string>#7daea3</string></dict>
+        </dict>
+    </array>
+</dict>
+</plist>

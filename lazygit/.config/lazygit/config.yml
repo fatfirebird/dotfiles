@@ -1,0 +1,14 @@
+git:
+  diffRenderers:
+    # After stowing the bat package on a new machine, run `bat cache --build`.
+    - command: >-
+        delta --{{colorScheme}} --paging=never --side-by-side
+        --syntax-theme=gruvbox-material-dark-hard
+        --line-numbers-left-format='{nm:>4} '
+        --line-numbers-right-format='{np:>4} '
+        --file-decoration-style=none --hunk-header-decoration-style=none
+
+os:
+  edit: "nvim {{filename}}"
+  editAtLine: "nvim +{{line}} {{filename}}"
+  editAtLineAndWait: "nvim +{{line}} {{filename}}"

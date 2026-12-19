@@ -1,6 +1,6 @@
 {
   "lastChangelogVersion": "1.9.1",
-  "theme": "gruvbox-material",
+  "theme": "gruvbox-material/gruvbox-material",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.2-sol",
   "defaultThinkingLevel": "medium",

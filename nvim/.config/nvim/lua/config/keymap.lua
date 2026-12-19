@@ -11,9 +11,6 @@ vim.keymap.set("n", "<leader>fy", fzf.registers, { desc = "Fuzzy find registers"
 vim.keymap.set("n", '<leader>f"', fzf.registers, { desc = "Fuzzy find registers" })
 vim.keymap.set("n", "<leader>fm", fzf.marks, { desc = "Fuzzy find marks" })
 
--- Neotree file
-vim.keymap.set("n", "<leader>b", ":Neotree filesystem reveal toggle left<CR>", { desc = "Neotree open left" })
-
 -- Navigate between windows
 vim.keymap.set("n", "<leader-h>", "<C-w>h", { desc = "Move to left split" })
 vim.keymap.set("n", "<leader-j>", "<C-w>j", { desc = "Move to split below" })
