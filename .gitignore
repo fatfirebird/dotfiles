@@ -6,6 +6,11 @@ bun.lock
 package-lock.json
 yarn.lock
 
+# Skills that could be restored from skills-lock.json
+/agents/.agents/skills/*
+# Skills that couldn't
+!/agents/.agents/skills/asd-ste100/
+
 # API keys and secrets
 .env
 .env.*
@@ -40,7 +45,10 @@ pi/.pi/agent/*
 !pi/.pi/agent/extension-settings/**
 !pi/.pi/agent/themes/
 !pi/.pi/agent/themes/**
-.scratch
 
 # worktrees
 .worktrees
+
+# slop
+docs
+.scratch
