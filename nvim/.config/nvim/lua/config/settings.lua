@@ -27,10 +27,10 @@ vim.diagnostic.config({
   virtual_text = true,
   signs = {
     text = {
-      [severity.ERROR] = " ",
-      [severity.WARN] = " ",
-      [severity.HINT] = "●",
-      [severity.INFO] = " ",
+      [severity.ERROR] = "E",
+      [severity.WARN] = "W",
+      [severity.HINT] = "H",
+      [severity.INFO] = "I",
     },
   },
   underline = true,
