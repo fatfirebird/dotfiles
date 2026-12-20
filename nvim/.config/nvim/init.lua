@@ -11,11 +11,16 @@ vim.pack.add({
   "https://github.com/HakonHarnes/img-clip.nvim",
 })
 
+require("config.settings")
+require("config.keymap")
+require("config.autocmd")
+
+require("zk").setup({ picker = "fzf_lua" })
+require("fidget").setup({})
+require("Comment").setup({})
+require("flash").setup({})
+
 vim.g.gruvbox_material_enable_italic = false
 vim.g.gruvbox_material_background = "hard"
 vim.g.gruvbox_material_diagnostic_virtual_text = "colored"
 vim.cmd.colorscheme("gruvbox-material")
-
-require("config.settings")
-require("config.keymap")
-require("config.autocmd")
