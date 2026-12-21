@@ -85,6 +85,10 @@
       "rev": "99848daf801789dbebe2192b475eb887d375002c",
       "src": "https://github.com/HakonHarnes/img-clip.nvim"
     },
+    "lazydev.nvim": {
+      "rev": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
+      "src": "https://github.com/folke/lazydev.nvim"
+    },
     "lspkind.nvim": {
       "rev": "c7274c48137396526b59d86232eabcdc7fed8a32",
       "src": "https://github.com/onsails/lspkind.nvim"
@@ -112,6 +116,10 @@
     "mini.notify": {
       "rev": "95531373d13c8b6d3a8e16ac7ce87d0a07e2f03f",
       "src": "https://github.com/echasnovski/mini.notify"
+    },
+    "mini.snippets": {
+      "rev": "493cc4678488b6352b54fb722eda739014f65129",
+      "src": "https://github.com/nvim-mini/mini.snippets"
     },
     "nvim-cmp": {
       "rev": "fe29aba4117227a6df637bc41e4b4fb4e98864a0",

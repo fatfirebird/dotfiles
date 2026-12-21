@@ -63,8 +63,8 @@ vim.api.nvim_create_autocmd("LspAttach", {
     vim.keymap.set("n", "<leader>D", vim.lsp.buf.type_definition, opts)
 
     -- Diagnostics
-    vim.keymap.set("n", "<leader>d", "<cmd>FzfLua diagnostics_document<CR>", opts)
-    vim.keymap.set("n", "D", vim.diagnostic.open_float, opts) -- show diagnostics for line
+    vim.keymap.set("n", "<leader>fd", "<cmd>FzfLua diagnostics_document<CR>", opts)
+    vim.keymap.set("n", "D", vim.diagnostic.open_float, opts)
 
     -- Workspaces
     vim.keymap.set("n", "<leader>wa", vim.lsp.buf.add_workspace_folder, opts)
@@ -82,9 +82,9 @@ vim.api.nvim_create_autocmd("LspAttach", {
     -- format
     vim.keymap.set("n", "<leader>F", function()
       require("conform").format({
-        lsp_fallback = false,
+        lsp_format = "last",
         async = false,
-        timeout_ms = 500,
+        timeout_ms = 1500,
       })
     end, opts)
   end,

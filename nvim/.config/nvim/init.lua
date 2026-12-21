@@ -9,6 +9,7 @@ vim.pack.add({
 
   "https://github.com/folke/flash.nvim",
   "https://github.com/HakonHarnes/img-clip.nvim",
+  "https://github.com/folke/lazydev.nvim",
 })
 
 require("config.settings")
@@ -17,8 +18,9 @@ require("config.autocmd")
 
 require("zk").setup({ picker = "fzf_lua" })
 require("fidget").setup({})
-require("Comment").setup({})
-require("flash").setup({})
+require("Comment").setup()
+require("flash").setup()
+require("lazydev").setup()
 
 vim.g.gruvbox_material_enable_italic = false
 vim.g.gruvbox_material_background = "hard"
