@@ -8,10 +8,10 @@ vim.pack.add({
   "https://github.com/numToStr/Comment.nvim",
   "https://github.com/smnatale/remark.nvim",
   "https://github.com/zk-org/zk-nvim",
-
   "https://github.com/folke/flash.nvim",
   "https://github.com/HakonHarnes/img-clip.nvim",
   "https://github.com/folke/lazydev.nvim",
+  "https://github.com/chentoast/marks.nvim",
 })
 
 require("config.settings")
@@ -23,6 +23,7 @@ require("fidget").setup({})
 require("Comment").setup()
 require("flash").setup()
 require("lazydev").setup()
+require("marks").setup()
 
 vim.g.gruvbox_material_enable_italic = false
 vim.g.gruvbox_material_background = "hard"
