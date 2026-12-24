@@ -24,7 +24,7 @@ vim.opt.autoread = true
 local severity = vim.diagnostic.severity
 
 vim.diagnostic.config({
-  virtual_text = false,
+  virtual_text = true,
   signs = {
     text = {
       [severity.ERROR] = "E",
