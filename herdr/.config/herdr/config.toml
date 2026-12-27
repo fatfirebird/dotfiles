@@ -27,6 +27,7 @@ pane_outer_borders = false
 pane_scrollbars = false
 tab_bar_position = "top"
 tab_bar_right = []
+sidebar_collapsed_mode = "hidden"
 
 [keys]
 prefix = "ctrl+space"
