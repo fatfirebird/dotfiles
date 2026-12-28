@@ -36,7 +36,6 @@ settings.local.json
 # pi runtime data and credentials
 pi/.pi/agent/*
 !pi/.pi/agent/settings.json
-!pi/.pi/agent/mcp.json
 !pi/.pi/agent/extensions/
 !pi/.pi/agent/extensions/**
 !pi/.pi/agent/skills/
