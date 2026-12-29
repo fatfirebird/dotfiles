@@ -80,6 +80,13 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "herdr": {
+      "commit": "fc0f99a5c54e40e60270c4f91c20ebaef03bb924",
+      "computedHash": "344ecec0a92a8e56ae86c2bc4cd30d94478a4fb85790e0c8de35cb7cd7ef48a9",
+      "skillPath": "skills/herdr/SKILL.md",
+      "source": "herdrdev/herdr",
+      "sourceType": "github"
+    },
     "implement": {
       "commit": "b59cab42bf1206e1363eafc37f71b21c3bcaa12f",
       "computedHash": "560465496ad0669329993bfdd0604e5c93b5c2446309a76f486040010b063908",
