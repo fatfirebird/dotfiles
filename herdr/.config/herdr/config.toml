@@ -33,8 +33,8 @@ sidebar_collapsed_mode = "hidden"
 prefix = "ctrl+space"
 settings = "prefix+alt+s"
 detach = ["prefix+d", "prefix+q"]
-reload_config = "prefix+r"
-resize_mode = "prefix+shift+r"
+reload_config = "prefix+shift+r"
+resize_mode = "prefix+r"
 
 # Herdr workspaces are the equivalent of tmux sessions here; tabs are windows.
 workspace_picker = ["prefix+w", "prefix+shift+s"]
