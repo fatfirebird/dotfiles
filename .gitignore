@@ -35,6 +35,8 @@ settings.local.json
 
 # pi runtime data and credentials
 pi/.pi/agent/*
+# Stow this directory link as one entry; Lite skips per-file symlinks.
+!pi/.pi/agent/agents
 !pi/.pi/agent/settings.json
 !pi/.pi/agent/extensions/
 !pi/.pi/agent/extensions/**
@@ -44,6 +46,10 @@ pi/.pi/agent/*
 !pi/.pi/agent/extension-settings/**
 !pi/.pi/agent/themes/
 !pi/.pi/agent/themes/**
+
+# Only the managed reviewer belongs in the Pi role store.
+/pi-agent-roles/*
+!/pi-agent-roles/reviewer.md
 
 # worktrees
 .worktrees
